@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>WhatsChat</title>
+    <meta name="theme-color" content="#6a5cff">
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<noscript>
+    <h2>Sorry! Your browser doesn't support JavaScript.</h2>
+</noscript>
+
+<!-- Username Page -->
+<div id="username-page" class="page">
+    <div class="username-page-container">
+        <div class="username-card">
+            <div class="brand-badge">WhatsChat</div>
+            <h1 class="title">Chat instantly with everyone</h1>
+            <p class="subtitle">Enter your username to join the live group chat</p>
+
+            <form id="usernameForm" name="usernameForm" class="username-form">
+                <div class="form-group">
+                    <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your username"
+                            autocomplete="off"
+                            class="form-control username-input"
+                            maxlength="20"
+                            required />
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary btn-submit">Join WhatsChat</button>
+                </div>
+            </form>
+
+            <div class="developer-credit">Developed by Nirmit Sahu</div>
+        </div>
+    </div>
+</div>
+
+<!-- Chat Page -->
+<div id="chat-page" class="page hidden">
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="chat-brand-wrap">
+                <div class="brand-badge small">WhatsChat</div>
+                <div class="chat-title-wrap">
+                    <h2>Live Group Chat</h2>
+                    <p>Talk, share, and stay connected</p>
+                </div>
+            </div>
+
+            <div class="user-info">
+                <span id="current-user" class="username-badge">User</span>
+            </div>
+        </div>
+
+        <div class="connecting hidden" id="connecting-indicator">
+            <div class="spinner"></div>
+            Connecting...
+        </div>
+
+        <ul id="messageArea" class="message-area"></ul>
+
+        <form id="messageForm" name="messageForm" class="message-form">
+            <div class="form-group">
+                <div class="input-group">
+                    <input
+                            type="text"
+                            id="message"
+                            placeholder="Type a message..."
+                            autocomplete="off"
+                            class="form-control message-input"
+                            maxlength="500" />
+                    <button type="submit" class="btn btn-primary btn-send">Send</button>
+                </div>
+            </div>
+            <div class="developer-credit compact">Developed by Nirmit Sahu</div>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/sockjs-client@1/dist/sockjs.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/stompjs@2.3.3/lib/stomp.js"></script>
+<script src="/js/main.js"></script>
+</body>
+</html>
